@@ -1,0 +1,1 @@
+This python script is necessary to run all of the other scripts in this repository, as it has several functions that custom build JSON components from the our CSV templates, based on the ArchivesSpace JSON schemas for each object.
